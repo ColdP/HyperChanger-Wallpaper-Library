@@ -1,0 +1,65 @@
+{
+  "title": "光绘",
+  "cardType": 1,
+  "count": 5,
+  "slideCount": 5,
+  "randomOrder": false,
+  "isSupportFullScreenAod": true,
+  "wallpapers": [
+    {
+      "thumbPath": "./Light01.jpg",
+      "previewPath": "./Light01.jpg",
+      "originPath": "./Light01.jpg",
+      "videoPath": "./Light01.mp4",
+      "sha1": "aadfb9222ef2721459f37cec293bcb34cba86674",
+      "videoType": 0,
+      "mattingMode": 0,
+      "allKeyFrame": 1,
+      "type": "videowallpaper"
+    },
+    {
+      "thumbPath": "./Light02.jpg",
+      "previewPath": "./Light02.jpg",
+      "originPath": "./Light02.jpg",
+      "videoPath": "./Light02.mp4",
+      "sha1": "7695bbf14e873319513e2a0e8c9282a4cdef39c3",
+      "videoType": 0,
+      "mattingMode": 0,
+      "allKeyFrame": 1,
+      "type": "videowallpaper"
+    },
+    {
+      "thumbPath": "./Light03.jpg",
+      "previewPath": "./Light03.jpg",
+      "originPath": "./Light03.jpg",
+      "videoPath": "./Light03.mp4",
+      "sha1": "b7c8688c126cbbb12ce864d51c65df2f71af6819",
+      "videoType": 0,
+      "mattingMode": 0,
+      "allKeyFrame": 1,
+      "type": "videowallpaper"
+    },
+    {
+      "thumbPath": "./Light04.jpg",
+      "previewPath": "./Light04.jpg",
+      "originPath": "./Light04.jpg",
+      "videoPath": "./Light04.mp4",
+      "sha1": "b626b0672a779f72ac76dbc4d132eccf3ed84cbc",
+      "videoType": 0,
+      "mattingMode": 0,
+      "allKeyFrame": 1,
+      "type": "videowallpaper"
+    },
+    {
+      "thumbPath": "./Light05.jpg",
+      "previewPath": "./Light05.jpg",
+      "originPath": "./Light05.jpg",
+      "videoPath": "./Light05.mp4",
+      "sha1": "8c21777b20f6f6e86d74c432ad978dd5e4b63333",
+      "videoType": 0,
+      "mattingMode": 0,
+      "allKeyFrame": 1,
+      "type": "videowallpaper"
+    }
+  ]
+}

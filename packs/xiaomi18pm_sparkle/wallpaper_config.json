@@ -1,0 +1,71 @@
+{
+  "title": "浮光",
+  "cardType": 1,
+  "count": 5,
+  "slideCount": 5,
+  "randomOrder": false,
+  "isSupportFullScreenAod": true,
+  "wallpapers": [
+    {
+      "thumbPath": "./wallpaper_DB.jpg",
+      "previewPath": "./wallpaper_DB.jpg",
+      "originPath": "./wallpaper_DB.jpg",
+      "videoPath": "./wallpaper_DB.mp4",
+      "sha1": "8063bf0434386fcf837652bb128d4a6bd1c53935",
+      "videoType": 0,
+      "mattingMode": 0,
+      "allKeyFrame": 1,
+      "type": "videowallpaper",
+      "cmf": "DB"
+    },
+    {
+      "thumbPath": "./wallpaper_WH.jpg",
+      "previewPath": "./wallpaper_WH.jpg",
+      "originPath": "./wallpaper_WH.jpg",
+      "videoPath": "./wallpaper_WH.mp4",
+      "sha1": "621354d546b01c683e449a71269a2b5eba6b2dc4",
+      "videoType": 0,
+      "mattingMode": 0,
+      "allKeyFrame": 1,
+      "type": "videowallpaper",
+      "cmf": "WH"
+    },
+    {
+      "thumbPath": "./wallpaper_PK.jpg",
+      "previewPath": "./wallpaper_PK.jpg",
+      "originPath": "./wallpaper_PK.jpg",
+      "videoPath": "./wallpaper_PK.mp4",
+      "sha1": "73d008f73a23a6234aeb80bfecd64ad0bb195cb8",
+      "videoType": 0,
+      "mattingMode": 0,
+      "allKeyFrame": 1,
+      "type": "videowallpaper",
+      "cmf": "PK"
+    },
+    {
+      "thumbPath": "./wallpaper_CY.jpg",
+      "previewPath": "./wallpaper_CY.jpg",
+      "originPath": "./wallpaper_CY.jpg",
+      "videoPath": "./wallpaper_CY.mp4",
+      "sha1": "43e6b8160a0ad011481a87c97a23db11dc6e8af9",
+      "videoType": 0,
+      "mattingMode": 0,
+      "allKeyFrame": 1,
+      "type": "videowallpaper",
+      "cmf": "CY"
+    },
+    {
+      "thumbPath": "./wallpaper_BK.jpg",
+      "previewPath": "./wallpaper_BK.jpg",
+      "originPath": "./wallpaper_BK.jpg",
+      "videoPath": "./wallpaper_BK.mp4",
+      "sha1": "7e7a4fbb752792131d1cdcce0ddcf3eddc1627ee",
+      "videoType": 0,
+      "mattingMode": 0,
+      "allKeyFrame": 1,
+      "type": "videowallpaper",
+      "cmf": "BK"
+    }
+  ],
+  "defaultCmfColor": "DB"
+}
