@@ -5,6 +5,7 @@ from __future__ import annotations
 
 import hashlib
 import json
+import struct
 import sys
 from pathlib import Path
 
@@ -31,6 +32,39 @@ def check_rel(rel: str, label: str) -> Path:
     if not p.exists():
         raise FileNotFoundError(f"Missing file for {label}: {rel}")
     return p
+
+
+def check_persona(video: Path, preview: Path, directory: Path, item: dict) -> None:
+    """Check the v1 MP4 and both manifests against the cloud entry."""
+    assert item["interactiveType"] == "persona3-v1", "Unsupported interactive profile"
+    assert video.stat().st_size <= 64 * 1024 * 1024
+    data = video.read_bytes()
+    marker = b"HyperChanger:P3R:v1:bundle"
+    assert data.endswith(marker), "Missing scene footer"
+    footer = len(data) - len(marker) - 40
+    sizes = struct.unpack_from(">10I", data, footer)
+    assert struct.unpack_from(">I4s", data, sizes[0]) == (len(data) - sizes[0], b"free")
+    offset = 0
+    for n, length in enumerate(sizes):
+        assert 32 <= length <= (48 if n == 9 else 8) * 1024 * 1024
+        part = data[offset:offset + length]
+        assert len(part) == length
+        if n in (0, 9):
+            kind = b"preview" if n == 0 else b"linkage"
+            assert part[4:8] == b"ftyp" and part.endswith(b"HyperChanger:P3R:v1:" + kind)
+        elif n <= 3:
+            assert part.startswith(bytes.fromhex("ffd8ff"))
+            if n == 1:
+                assert part == preview.read_bytes(), "Cover differs from lock frame"
+        else:
+            assert part.startswith(bytes.fromhex("89504e470d0a1a0a"))
+        offset += length + (8 if n == 0 else 0)
+    assert offset == footer, "Inconsistent scene lengths"
+    for filename, group, field in (("pack_meta.json", "entries", "videoFile"),
+                                   ("wallpaper_config.json", "wallpapers", "videoPath")):
+        manifest = json.loads((directory / filename).read_text(encoding="utf-8"))
+        matches = [e for e in manifest[group] if directory / e[field] == video]
+        assert len(matches) == 1 and all(matches[0][key] == item[key] for key in ("sha1", "interactiveType"))
 
 
 def main() -> int:
@@ -69,6 +103,8 @@ def main() -> int:
             assert actual_sha1 == item["sha1"], (
                 f"SHA-1 mismatch for {item['video']}: index={item['sha1']} actual={actual_sha1}"
             )
+            if "interactiveType" in item:
+                check_persona(vid, prev, cat_dir, item)
             total_items += 1
 
     print(f"OK: validated {len(categories)} categories, {total_items} wallpapers.")

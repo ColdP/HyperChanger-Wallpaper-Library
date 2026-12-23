@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "repository": "ColdP/HyperChanger-Wallpaper-Library",
   "branch": "main",
-  "updatedAt": "2026-12-22",
+  "updatedAt": "2026-12-23",
   "categories": [
     {
       "id": "xiaomi18pm_sparkle",
@@ -213,6 +213,41 @@
           "fps": 60,
           "durationMs": 2000,
           "sizeBytes": 6669580
+        }
+      ]
+    },
+    {
+      "id": "persona",
+      "title": "女神异闻录",
+      "titleEn": "Persona",
+      "titleJa": "ペルソナ",
+      "subtitle": "息屏、锁屏与桌面联动",
+      "subtitleEn": "Always-on display, lock screen and home screen transitions",
+      "subtitleJa": "常時表示・ロック画面・ホーム画面の連動",
+      "sourceDevice": "Persona 3 Reload",
+      "isCmfDynamic": false,
+      "defaultCmfColor": "",
+      "supportFullScreenAod": true,
+      "path": "packs/persona",
+      "items": [
+        {
+          "key": "p3r",
+          "title": "Persona 3 Reload",
+          "titleEn": "Persona 3 Reload",
+          "titleJa": "ペルソナ３ リロード",
+          "cmf": "",
+          "accentHex": "#102A69",
+          "video": "packs/persona/P3R.mp4",
+          "preview": "packs/persona/P3R.jpg",
+          "allKeyFrame": false,
+          "supportFullScreenAod": true,
+          "width": 1080,
+          "height": 2338,
+          "fps": 30,
+          "durationMs": 2000,
+          "sha1": "5aaaf68d36570ec11610727fd5f8acb74c417aa7",
+          "interactiveType": "persona3-v1",
+          "sizeBytes": 16269198
         }
       ]
     }

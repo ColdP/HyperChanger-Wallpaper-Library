@@ -1,0 +1,22 @@
+{
+  "title": "女神异闻录",
+  "cardType": 1,
+  "count": 1,
+  "slideCount": 1,
+  "randomOrder": false,
+  "isSupportFullScreenAod": true,
+  "wallpapers": [
+    {
+      "thumbPath": "./P3R.jpg",
+      "previewPath": "./P3R.jpg",
+      "originPath": "./P3R.jpg",
+      "videoPath": "./P3R.mp4",
+      "sha1": "5aaaf68d36570ec11610727fd5f8acb74c417aa7",
+      "videoType": 0,
+      "mattingMode": 0,
+      "allKeyFrame": 0,
+      "type": "videowallpaper",
+      "interactiveType": "persona3-v1"
+    }
+  ]
+}
